@@ -1,4 +1,4 @@
-`SPECS` dispatches system in a manner that any system which does NOT have any conflicting `SystemData` can be run in parallel. Conflicting data is when there are storages which are mutable.
+`SPECS` dispatches system in a manner that any system which does NOT have any conflicting `SystemData` can be run in parallel. Systems have conflicting data as soon as one system needs mutable access and another systems needs any access too. 
 
 This has important implication for the brain management (performance critical part).
 
